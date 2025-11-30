@@ -1,0 +1,18 @@
+{
+"version": "0.2.0",
+"configurations": [
+    {
+    "type": "java",
+    "name": "Ejecutar Main",
+    "request": "launch",
+    "mainClass": "Main",
+    "cwd": "${workspaceFolder}",
+    "classPaths": [
+        "${workspaceFolder}/src",
+        "${workspaceFolder}/lib/mysql-connector-j-9.4.0.jar",
+        "${workspaceFolder}"
+    ],
+    "vmArgs": "-Dfile.encoding=UTF-8"
+    }
+]
+}

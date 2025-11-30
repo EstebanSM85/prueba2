@@ -1,0 +1,8 @@
+{
+    "java.configuration.runtimes": [],
+    "files.encoding": "utf8",
+    "editor.formatOnSave": true,
+    "java.project.referencedLibraries": [
+        "lib/mysql-connector-j-9.4.0.jar"
+    ]
+}
